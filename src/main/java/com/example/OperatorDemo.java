@@ -9,7 +9,7 @@ package com.example;
 public class OperatorDemo {
 
     public static void main(String[] args) {
-        int a = 10;
+        int a = 220;
         int b = 3;
 
         System.out.println(a + b);  // 13  加
